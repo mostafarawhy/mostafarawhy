@@ -2,23 +2,19 @@
 
 # Mostafa Rawhy
 
-**Frontend Engineer** · Cairo, Egypt · Open to Remote
+**Frontend Engineer** · React · Next.js · TypeScript · Cairo, Egypt (CET+1)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rawhy--portfolio.vercel.app-f0ede6?style=flat-square&logo=vercel&logoColor=black)](https://rawhy-portfolio.vercel.app)
-[![Portfolio](https://img.shields.io/badge/DentaFlow-Live_Demo-0066cc?style=flat-square)](https://clinic-os-alpha.vercel.app)
-[![GitTrack](https://img.shields.io/badge/GitTrack-Live_Demo-0066cc?style=flat-square)](https://git-trac-k.vercel.app)
-[![Email](https://img.shields.io/badge/Email-mostafarawhydev@gmail.com-333?style=flat-square)](mailto:mostafarawhydev@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mostafa_Rawhy-0077b5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mostafa-rawhy-b7ab522b2/)
+[![Email](https://img.shields.io/badge/Email-mostafarawhydev@gmail.com-333?style=flat-square)](mailto:mostafarawhydev@gmail.com)
 
 </div>
 
 ---
 
-Eight years leading people under pressure. Now I build software instead. Self-taught, no CS degree, shipped real products for real clients.
+Frontend Engineer building React, Next.js and TypeScript applications, with full-stack experience in Prisma and PostgreSQL. Former Army captain who led 40+ personnel. Open to remote full-time or B2B contract roles.
 
----
-
-### What I work with
+### Stack
 
 ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -26,57 +22,31 @@ Eight years leading people under pressure. Now I build software instead. Self-ta
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 ---
 
 ### Projects
 
-**[DentaFlow](https://clinic-os-alpha.vercel.app)** · [repo](https://github.com/mostafarawhy/ClinicOS)
+**[Wildridge Hunting](https://wildridge-hunting.vercel.app)** · [repo](https://github.com/mostafarawhy/wildridge-hunting)
 
-Full-stack dental clinic management system built for a real Upwork client. Role-based dashboard for admins, dentists, and receptionists — appointment scheduling, patient management, weekly calendar, and analytics.
+Public edition of a trilingual (English, Arabic RTL, Russian) e-commerce platform I built as sole engineer for a UAE-licensed hunting retailer. Client launch pending; payments mocked in the demo. 99 pages (43 storefront, 56 admin), 66 Prisma models, 8 staff roles and 26 permissions enforced in server actions, and 1,898 translation keys in parity across three languages. The demo has one-click customer, business and staff accounts.
 
-`Next.js 15` `TypeScript` `Prisma` `PostgreSQL` `NextAuth.js` `Recharts`
-
----
-
-**[GitTrack](https://git-trac-k.vercel.app)** · [repo](https://github.com/mostafarawhy/GitTrack)
-
-GitHub analytics dashboard with AI-generated developer profiling via OpenRouter. Search any GitHub user — get real stats and a streamed AI summary of their profile.
-
-`Next.js 15` `TypeScript` `OpenRouter` `Recharts` `shadcn/ui`
+`Next.js 15` `React 19` `TypeScript` `Prisma 7` `PostgreSQL` `Supabase` `Auth.js v5` `next-intl` `Tailwind CSS 4`
 
 ---
 
-**[Dermatique](https://dermatique-e-commerce-skincare-prod.vercel.app)** · [repo](https://github.com/mostafarawhy/Dermatique-E-commerce-skincare-products)
+**[DentaFlow](https://clinic-os-alpha.vercel.app/login)** · [repo](https://github.com/mostafarawhy/ClinicOS)
 
-Full-stack e-commerce platform with JWT auth, Google OAuth, PayPal integration, and debounced product search.
+Dental clinic management system for an Upwork client (5-star review). Replaced Excel scheduling; the clinic reported daily capacity rising from 18 to about 25 appointments. Role-based access for admins, dentists and receptionists, scheduling with conflict detection, patient records, a weekly calendar and analytics.
 
-`React` `Node.js` `MongoDB` `Express`
-
----
-
-**[Foodies-Gram](https://github.com/mostafarawhy/Foodies-Gram)** · [repo](https://github.com/mostafarawhy/Foodies-Gram)
-
-Real-time social platform with custom hooks architecture, multi-provider OAuth, and live updates.
-
-`React` `Firebase` `Framer Motion`
+`Next.js 15` `TypeScript` `Prisma` `PostgreSQL` `Auth.js v5` `Recharts`
 
 ---
 
-### Stats
+**[Eywa Studio](https://eywa-studio.vercel.app)** · [repo](https://github.com/mostafarawhy/eywa-studio)
 
-<div align="center">
+CMS-driven agency landing page for an Upwork client (5-star review), with 6 Sanity content types and 10 animated sections. Desktop Lighthouse: 100 Performance, 100 SEO, 100 Best Practices, 90 Accessibility. The link is a demo deployment with placeholder content, not the client's live site.
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=mostafarawhy&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakLabel=8b949e&sideLabels=8b949e&dates=8b949e)](https://git.io/streak-stats)
-
-</div>
-
----
-
-<div align="center">
-
-**Open to work** · Remote frontend roles · Startups preferred
-
-</div>
+`Next.js 16` `TypeScript` `Sanity` `Framer Motion` `Tailwind CSS 4`
